@@ -1,51 +1,53 @@
-# Hi, I'm Kanishk Bairagi 👋
+### Kanishk Bairagi — Systems, Algorithms & Full-Stack Engineering
 
-**Software Developer** at **Jawam Infotech** · B.Tech in Computer Science & Engineering (LNCT)
+I am a **Software Developer** at Jawam Infotech and a **Computer Science graduate (B.Tech CSE)** preparing for **MS in Computer Science** studies. While my [Portfolio](https://kanishk-bairagi-portfolio.vercel.app/) showcases live demos and my background, this GitHub focuses on **how my systems are designed under the hood**: invariants, retrieval math, graph algorithms, and security boundaries.
 
-Focused on **full-stack web architecture, algorithms, information retrieval, and applied systems engineering**. I enjoy building production web software and interactive computer science tools that translate theoretical invariants into usable systems.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-kanishk--bairagi--portfolio.vercel.app-10b981?style=flat-square&logo=vercel&logoColor=white)](https://kanishk-bairagi-portfolio.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kanishk_Bairagi-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kanishk-bairagi-bb20a641a/)
-[![Email](https://img.shields.io/badge/Email-kanishk.bairagi00@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kanishk.bairagi00@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-10b981?style=flat-square&logo=vercel&logoColor=white)](https://kanishk-bairagi-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kanishk-bairagi-bb20a641a/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kanishk.bairagi00@gmail.com)
 
 ---
 
-### Experience
+### Areas of Technical & Graduate Interest
 
-- **Software Developer (Full-time)** — *Jawam Infotech* (`Oct 2026 – Present`, Indore, India)
-  Promoted from Intern to Software Developer; built modular React components, added API response caching, and optimized client state lifecycles, sustaining **95+ Core Web Vitals**.
-- **Frontend Developer Intern** — *Jawam Infotech* (`Jun 2026 – Sep 2026`, Indore, India)
-  Built a 46-route React SPA with route-level code splitting (`React.lazy`/`Suspense`) keeping initial bundles `< 140 KB`, developed a streaming AI chat widget with chunked token parsing, and automated WebP/AVIF media conversion cutting payloads by **72%** (`45 MB -> 8.2 MB`, **96+ Lighthouse**, `FCP: 1.05s`, `CLS: 0.00`).
-- **Frontend Trainee** — *Talentrise Technokrate Pvt. Ltd.* (`Dec 2025 – Mar 2026`, Remote)
-  Built modular UI components and responsive views with React.js and Tailwind CSS, integrated RESTful APIs, and followed collaborative Git workflows.
+- **Algorithms & Runtime Verification** — Designing deterministic state machines that prove and visualize asymptotic bounds (`AVL`, `Dijkstra`, `Tries`, amortized buffer growth).
+- **Information Retrieval & Knowledge Graphs** — Probabilistic ranking (`Okapi BM25`), inverted indexing, prefix tries, and force-directed graph layouts at 60 FPS.
+- **Graph Theory & Optimization** — Cycle prevention (`3-Color DFS`), topological stratification (`Kahn's Algorithm`), and dependency bottleneck scheduling (`CPM DP`).
+- **Applied Cryptography & Backend Systems** — Zero-knowledge browser trust boundaries (`W3C Web Crypto AES-256-GCM`, `PBKDF2-SHA256`), connection pooling, and distributed rate limiting (`Redis`).
 
 ---
 
-### Key Technical Projects
+### Engineering Map Across My Repositories
 
-| Project | Engineering Focus & Outcomes | Links |
-| :--- | :--- | :--- |
-| **Algorithmic State Engine & Invariant Visualizer** | Interactive algorithm execution tool used by **166+ verified students across 9 countries** (**250+ runs**, **79% mobile engagement**). Implements AVL self-balancing (`h <= 1.44 log2(N+2)` across LL/RR/LR/RL rotations), Dijkstra Priority Queue relaxation, Trie `O(L)` prefix traversal, and dynamic array buffer doubling (`C -> 2C`). | [Live Demo](https://data-structure-visualizerr.vercel.app) · [Source](https://github.com/kanishkbairagi/data-structure-visualizerr) |
-| **Notation: Topological Knowledge Graph & IR Engine** | In-memory **Okapi BM25** search core (`k1 = 1.2, b = 0.75`) with inverted index postings and prefix Trie autocomplete achieving **sub-1.2ms** search, used by **115+ global users across 8 countries** (**165+ explorations**). Includes a 60 FPS HTML5 Canvas Euler physics simulation, `O(|V| + |E|)` BFS shortest-path routing, and AST Markdown linking. | [Live Demo](https://notation-app-six.vercel.app/) · [Source](https://github.com/kanishkbairagi/notation-app) |
-| **Visual Habit Graph (VHG): Full-Stack DAG Engine** | Full-stack **MERN + D3.js** application modeling habit dependencies as Directed Acyclic Graphs (DAG). Prevents circular dependencies via 3-Color DFS cycle detection in `O(|V| + |E|)` time and computes execution layers and bottlenecks using Kahn's topological sort and Critical Path Method (CPM) dynamic programming. | [Live Demo](https://visual-habit-graph.vercel.app/) · [Source](https://github.com/kanishkbairagi/visual-habit-graph) |
-| **Affective Vault: Emotion Telemetry Platform** | Zero-Knowledge client-side encryption using W3C Web Crypto (**AES-256-GCM**) with **PBKDF2-SHA256** (`100k` rounds, 128-bit salt). Models continuous affective state vectors (`x, y in [-1.0, 1.0]`) via Russell's 2D Circumplex on **TypeScript/Express**, pooled **PostgreSQL (`pg-pool`)**, **Redis** sliding-window rate limiting, and **Docker Compose**. | [Live Demo](https://emoji-based-mood-diary-with-color-a.vercel.app/) · [Source](https://github.com/kanishkbairagi/emoji-based-mood-diary-with-color-adaptive-themes) |
+```mermaid
+flowchart LR
+    CS["Core CS Foundations"] --> ALG["Algorithms & Invariants"]
+    CS --> IR["Information Retrieval"]
+    CS --> GR["Graph Optimization"]
+    CS --> SEC["Zero-Knowledge Security"]
 
----
-
-### Technical Stack
-
-| Category | Technologies |
-| :--- | :--- |
-| **Programming Languages** | TypeScript, JavaScript (ES6+), Python, C/C++, HTML5, CSS3, SQL |
-| **Frontend** | React.js, Vite, Tailwind CSS, Framer Motion, Redux |
-| **Backend** | Node.js, Express.js, RESTful APIs |
-| **Databases** | MongoDB, PostgreSQL, SQL, Redis |
-| **Developer Tools & Cloud** | Git, GitHub, Docker Compose, Vercel Edge, Chrome DevTools, CI/CD Pipelines |
+    ALG --> R1["data-structure-visualizerr (166+ Users)"]
+    IR --> R2["notation-app (Sub-1.2ms BM25)"]
+    GR --> R3["visual-habit-graph (DAG + CPM DP)"]
+    SEC --> R4["affective-vault (AES-256-GCM + Redis)"]
+```
 
 ---
 
-### Education
+### Design Decisions & Algorithmic Guarantees
 
-**Lakshmi Narain College of Technology (LNCT)** — Indore, India  
-*B.Tech in Computer Science and Engineering (2021 – 2025)*  
-Relevant Coursework: Data Structures & Algorithms, Analysis and Design of Algorithms (ADA), Operating Systems, Database Management Systems (DBMS), Computer Networks, Object-Oriented Programming (OOP).
+Instead of listing feature bullets, here are the **core CS problems and engineering trade-offs** implemented in my pinned repositories:
+
+| Repository | Problem Solved | Design Choice & Complexity Guarantee | Live / Code |
+| :--- | :--- | :--- | :--- |
+| **Algorithmic State Engine** | Making pointer/rotation invariants observable without blocking UI frames | Decoupled async step queue enforcing AVL height bound `h <= 1.44 log2(N + 2)` across LL/RR/LR/RL rotations, Priority Queue Dijkstra relaxation, `O(L)` Trie traversal, and amortized `O(1)` buffer doubling (`C -> 2C`) — validated by **166+ students across 9 countries**. | [App](https://data-structure-visualizerr.vercel.app) · [Repo](https://github.com/kanishkbairagi/data-structure-visualizerr) |
+| **Notation (IR Engine)** | Sub-millisecond semantic search + real-time graph layout without a backend search cluster | In-memory **Okapi BM25** (`k1 = 1.2, b = 0.75`) backed by inverted postings + Prefix Trie (**< 1.2ms** queries), paired with a 60 FPS HTML5 Canvas Euler physics loop, `O(|V| + |E|)` BFS shortest path, and AST Markdown links — used by **115+ users across 8 countries**. | [App](https://notation-app-six.vercel.app/) · [Repo](https://github.com/kanishkbairagi/notation-app) |
+| **Visual Habit Graph** | Preventing circular dependency deadlocks in user-defined workflows | Formalized routines as **DAGs**: rejects back-edges via 3-Color DFS in `O(|V| + |E|)`, resolves unlock layers via Kahn's topological sort, and locates zero-slack bottlenecks via Critical Path Method (CPM) DP. | [App](https://visual-habit-graph.vercel.app/) · [Repo](https://github.com/kanishkbairagi/visual-habit-graph) |
+| **Affective Vault** | Storing sensitive behavioral telemetry without trusting the server with plaintext | Client-side **AES-256-GCM** encryption via W3C Web Crypto (`PBKDF2-SHA256`, 100k rounds, 128-bit salt), Russell's 2D Circumplex vectors (`x, y in [-1.0, 1.0]`), pooled PostgreSQL (`pg-pool`), and Redis sliding-window rate limiting. | [App](https://emoji-based-mood-diary-with-color-a.vercel.app/) · [Repo](https://github.com/kanishkbairagi/emoji-based-mood-diary-with-color-adaptive-themes) |
+
+---
+
+### Currently Exploring
+
+- **Performance & Bundle Engineering:** Route-level code splitting, caching strategies, and Core Web Vitals optimization in production React/Node systems.
+- **Systems Benchmarking:** Evaluating latency, failure modes, and throughput across full-stack API architectures.
