@@ -1,4 +1,4 @@
-### Kanishk Bairagi — Systems, Algorithms & Full-Stack Engineering
+Hi, I'm Kanishk Bairagi 👋
 
 I am a **Software Developer** at Jawam Infotech and a **Computer Science graduate (B.Tech CSE)** preparing for **MS in Computer Science** studies. While my [Portfolio](https://kanishk-bairagi-portfolio.vercel.app/) showcases live demos and my background, this GitHub focuses on **how my systems are designed under the hood**: invariants, retrieval math, graph algorithms, and security boundaries.
 
