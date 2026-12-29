@@ -1,6 +1,6 @@
 Hi, I'm Kanishk Bairagi 👋
 
-I am a **Software Developer** at Jawam Infotech and a **Computer Science graduate (B.Tech CSE)** preparing for **MS in Computer Science** studies. While my [Portfolio](https://kanishk-bairagi-portfolio.vercel.app/) showcases live demos and my background, this GitHub focuses on **how my systems are designed under the hood**: invariants, retrieval math, graph algorithms, and security boundaries.
+I am a **Software Developer** at Jawam Infotech and a **Computer Science graduate (B.Tech CSE)**. While my [Portfolio](https://kanishk-bairagi-portfolio.vercel.app/) showcases live demos and my background, this GitHub focuses on **how my systems are designed under the hood**: invariants, retrieval math, graph algorithms, and security boundaries.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live-10b981?style=flat-square&logo=vercel&logoColor=white)](https://kanishk-bairagi-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kanishk-bairagi-bb20a641a/)
