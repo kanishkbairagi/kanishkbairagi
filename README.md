@@ -8,32 +8,6 @@ I am a **Software Developer** at Jawam Infotech and a **Computer Science graduat
 
 ---
 
-### Areas of Technical & Graduate Interest
-
-- **Algorithms & Runtime Verification** — Designing deterministic state machines that prove and visualize asymptotic bounds (`AVL`, `Dijkstra`, `Tries`, amortized buffer growth).
-- **Information Retrieval & Knowledge Graphs** — Probabilistic ranking (`Okapi BM25`), inverted indexing, prefix tries, and force-directed graph layouts at 60 FPS.
-- **Graph Theory & Optimization** — Cycle prevention (`3-Color DFS`), topological stratification (`Kahn's Algorithm`), and dependency bottleneck scheduling (`CPM DP`).
-- **Applied Cryptography & Backend Systems** — Zero-knowledge browser trust boundaries (`W3C Web Crypto AES-256-GCM`, `PBKDF2-SHA256`), connection pooling, and distributed rate limiting (`Redis`).
-
----
-
-### Engineering Map Across My Repositories
-
-```mermaid
-flowchart LR
-    CS["Core CS Foundations"] --> ALG["Algorithms & Invariants"]
-    CS --> IR["Information Retrieval"]
-    CS --> GR["Graph Optimization"]
-    CS --> SEC["Zero-Knowledge Security"]
-
-    ALG --> R1["data-structure-visualizerr (166+ Users)"]
-    IR --> R2["notation-app (Sub-1.2ms BM25)"]
-    GR --> R3["visual-habit-graph (DAG + CPM DP)"]
-    SEC --> R4["affective-vault (AES-256-GCM + Redis)"]
-```
-
----
-
 ### Design Decisions & Algorithmic Guarantees
 
 Instead of listing feature bullets, here are the **core CS problems and engineering trade-offs** implemented in my pinned repositories:
